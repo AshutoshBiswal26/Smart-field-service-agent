@@ -1,0 +1,36 @@
+SENSOR LOG - PUMP XR-5000 Unit #A-247
+Timestamp: 2025-10-20 14:32:15
+Duration: Last 60 minutes
+
+TEMPERATURE READINGS:
+14:32 - 92°C [WARNING]
+14:35 - 94°C [WARNING]
+14:38 - 96°C [CRITICAL]
+14:41 - 98°C [CRITICAL]
+14:44 - 99°C [CRITICAL]
+
+VIBRATION LEVELS:
+14:32 - 4.2 mm/s [NORMAL]
+14:35 - 4.5 mm/s [NORMAL]
+14:38 - 4.8 mm/s [ELEVATED]
+14:41 - 5.1 mm/s [ELEVATED]
+14:44 - 5.3 mm/s [WARNING]
+
+PRESSURE READINGS:
+Inlet: 1.2 bar [NORMAL]
+Outlet: 8.5 bar [NORMAL]
+
+RPM: 1450 [NORMAL]
+
+OIL LEVEL: 45% [LOW]
+
+RUNTIME HOURS: 8,247 hours
+LAST MAINTENANCE: 2025-08-15 (66 days ago)
+
+ALERTS:
+- Temperature exceeding safe operating range
+- Oil level below recommended minimum (50%)
+- Vibration trending upward
+- Maintenance overdue (scheduled every 60 days)
+
+RECOMMENDATION: Immediate shutdown and inspection required

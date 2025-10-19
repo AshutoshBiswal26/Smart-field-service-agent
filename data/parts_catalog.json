@@ -1,0 +1,93 @@
+{
+  "parts": [
+    {
+      "part_number": "XR5000-IMP-01",
+      "name": "Impeller Assembly",
+      "description": "High-efficiency impeller for XR-5000 series pumps",
+      "price": 245.00,
+      "stock_status": "In Stock",
+      "lead_time_days": 2,
+      "category": "rotating_parts"
+    },
+    {
+      "part_number": "XR5000-BRG-02",
+      "name": "Deep Groove Ball Bearings",
+      "description": "Premium grade bearings, set of 2",
+      "price": 89.50,
+      "stock_status": "In Stock",
+      "lead_time_days": 1,
+      "category": "bearings"
+    },
+    {
+      "part_number": "XR5000-GSK-03",
+      "name": "Gasket Set",
+      "description": "Complete gasket kit for pump assembly",
+      "price": 32.00,
+      "stock_status": "In Stock",
+      "lead_time_days": 1,
+      "category": "seals"
+    },
+    {
+      "part_number": "XR5000-SEL-04",
+      "name": "Mechanical Seal Kit",
+      "description": "High-temperature mechanical seal assembly",
+      "price": 156.00,
+      "stock_status": "In Stock",
+      "lead_time_days": 3,
+      "category": "seals"
+    },
+    {
+      "part_number": "XR5000-FLT-05",
+      "name": "Inlet Filter Cartridge",
+      "description": "50 micron filter cartridge",
+      "price": 45.00,
+      "stock_status": "In Stock",
+      "lead_time_days": 1,
+      "category": "filters"
+    },
+    {
+      "part_number": "XR5000-ORG-06",
+      "name": "O-Ring Set",
+      "description": "Viton O-rings, set of 12",
+      "price": 28.00,
+      "stock_status": "In Stock",
+      "lead_time_days": 1,
+      "category": "seals"
+    },
+    {
+      "part_number": "XR5000-CPL-01",
+      "name": "Shaft Coupling",
+      "description": "Flexible coupling for motor-pump connection",
+      "price": 112.00,
+      "stock_status": "Low Stock",
+      "lead_time_days": 5,
+      "category": "rotating_parts"
+    },
+    {
+      "part_number": "OIL-VG68",
+      "name": "Bearing Oil ISO VG 68",
+      "description": "Premium synthetic bearing oil, 5L container",
+      "price": 67.00,
+      "stock_status": "In Stock",
+      "lead_time_days": 1,
+      "category": "lubricants"
+    }
+  ],
+  "tools": [
+    {
+      "tool_id": "TOOL-001",
+      "name": "Torque Wrench Set",
+      "description": "Calibrated torque wrench 10-50 Nm"
+    },
+    {
+      "tool_id": "TOOL-002",
+      "name": "Dial Indicator",
+      "description": "Precision alignment tool"
+    },
+    {
+      "tool_id": "TOOL-003",
+      "name": "Bearing Puller",
+      "description": "Hydraulic bearing removal tool"
+    }
+  ]
+}

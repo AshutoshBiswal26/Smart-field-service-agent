@@ -1,0 +1,69 @@
+INDUSTRIAL PUMP MODEL XR-5000 - MAINTENANCE MANUAL
+
+SECTION 1: COMMON ISSUES AND TROUBLESHOOTING
+
+1.1 OVERHEATING ISSUES
+Symptom: Pump temperature exceeds 85°C
+Possible Causes:
+- Insufficient lubrication in bearings
+- Blocked cooling vents
+- Worn impeller causing friction
+
+Repair Steps:
+1. Shut down pump and allow to cool for 30 minutes
+2. Inspect cooling vents for debris - clean with compressed air
+3. Check oil level in bearing housing - refill if below minimum line
+4. Remove impeller cover (4x M8 bolts)
+5. Inspect impeller for wear or damage
+6. Replace impeller if clearance exceeds 2mm
+7. Reassemble and test run for 10 minutes
+
+Required Parts:
+- Bearing oil (ISO VG 68)
+- Impeller assembly (Part #XR5000-IMP-01)
+- Gasket set (Part #XR5000-GSK-03)
+
+1.2 VIBRATION AND NOISE
+Symptom: Excessive vibration or grinding noise
+Possible Causes:
+- Misaligned shaft
+- Worn bearings
+- Loose mounting bolts
+
+Repair Steps:
+1. Stop pump immediately
+2. Check all mounting bolts - torque to 45 Nm
+3. Inspect shaft alignment with dial indicator
+4. If misaligned, loosen motor mounts and realign
+5. Check bearing play - replace if radial play exceeds 0.5mm
+6. Balance impeller if vibration persists
+
+Required Parts:
+- Deep groove ball bearings (Part #XR5000-BRG-02)
+- Shaft coupling (Part #XR5000-CPL-01)
+
+1.3 LOW PRESSURE OUTPUT
+Symptom: Discharge pressure below 6 bar
+Possible Causes:
+- Clogged inlet filter
+- Air leak in suction line
+- Worn seals
+
+Repair Steps:
+1. Check inlet filter - clean or replace if clogged
+2. Inspect suction line connections for air leaks
+3. Apply soapy water to joints - look for bubbles
+4. Replace mechanical seal if leaking
+5. Prime pump before restart
+6. Verify discharge pressure reaches 8-10 bar normal range
+
+Required Parts:
+- Inlet filter cartridge (Part #XR5000-FLT-05)
+- Mechanical seal kit (Part #XR5000-SEL-04)
+- O-ring set (Part #XR5000-ORG-06)
+
+SECTION 2: PREVENTIVE MAINTENANCE SCHEDULE
+- Weekly: Check oil levels, inspect for leaks
+- Monthly: Clean filters, check vibration levels
+- Quarterly: Replace seals, lubricate bearings
+- Annually: Complete overhaul and inspection
